@@ -8,3 +8,8 @@ java와 scala 의 가장 큰 차이는 ';' 세미콜론이 옵셔널 하다는 �
 
 
 **scala는 서로의 메소드를 통해 커뮤니케이션하는 객체들의 모음 정로도 생각 할 수 있다.**
+
+기본용어들
+Objects - object는 상태들(states -> 변수등. ), 행동들(behaviors -> 메소드, 펑션등을 말하는듯) 을 가지고있다.
+  예를 들면 개는 이름, 색, 품종 등의 상태를 가지고있고, 흔들거리기, 짖기, 먹기 등의 행동등을 가지고있다.
+ (원문 : A dog has states - color, name, breed as well as behaviors - wagging, barking, and eating.) 
